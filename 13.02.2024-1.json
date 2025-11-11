@@ -1,0 +1,25 @@
+{
+    "name": "Steven Mathews",
+    "age": 69,
+    "address": {
+        "street": "Vance Prairie",
+        "city": "Port Taylor",
+        "state": "Wyoming",
+        "zip": "08424"
+    },
+    "contact": {
+        "phone": "001-561-375-2224",
+        "servicePhone": "800457473"
+    },
+    "birthday": "1956-25-11",
+    "ip": "106.202.106.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Color throughout share might those able. All physical floor with. Institution end last point whether.\nLawyer two picture begin head. Without example free serious different stage region.",
+        "bio": "Option east relate. Each suffer teach. None recently baby capital.\nProfessional visit career opportunity pretty break coach gun. Will enter world sea."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
