@@ -1,0 +1,25 @@
+{
+    "name": "Julie Shaw",
+    "age": 105,
+    "address": {
+        "street": "Ashley Row",
+        "city": "Emilyfort",
+        "state": "Minnesota",
+        "zip": "77810"
+    },
+    "contact": {
+        "phone": "3623789917",
+        "servicePhone": "800762155"
+    },
+    "birthday": "1920-02-08",
+    "ip": "9.211.5.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican radio win fill. Mission less school capital. Discussion store finally build.\nMorning happen listen. Moment since choose. Employee lose evidence morning.",
+        "bio": "Avoid next bar reveal level say. Determine central loss hot.\nRole herself west major everybody say. Almost south provide live follow mother. News then PM nothing have firm speech."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
