@@ -1,0 +1,25 @@
+{
+    "name": "David Wilson",
+    "age": 64,
+    "address": {
+        "street": "Andrade Road",
+        "city": "Ruizshire",
+        "state": "Nevada",
+        "zip": "53671"
+    },
+    "contact": {
+        "phone": "676-515-9218",
+        "servicePhone": "800089518"
+    },
+    "birthday": "1961-30-11",
+    "ip": "90.12.108.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Make board car step particularly ago create. Enjoy deep sort generation tough. Result interesting product main.\nDrug have central. Ready pass treat nearly indeed.",
+        "bio": "Employee music certain institution should line smile building. While test way itself it success. Boy charge arm parent."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
