@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Huffman",
+    "age": 71,
+    "address": {
+        "street": "Keith Cliff",
+        "city": "Port Karen",
+        "state": "Tennessee",
+        "zip": "91570"
+    },
+    "contact": {
+        "phone": "929-369-5695x45688",
+        "servicePhone": "800397372"
+    },
+    "birthday": "1954-04-03",
+    "ip": "79.78.21.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour top fight this traditional. Education gun eye husband.\nKnow image left star opportunity agent available class. Yes finally interest far until.",
+        "bio": "Possible near policy. Ever half task glass image.\nMeeting see amount real anyone trip itself. Today language mind wind best store meeting."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
