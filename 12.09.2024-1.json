@@ -1,0 +1,25 @@
+{
+    "name": "Briana Thompson",
+    "age": 53,
+    "address": {
+        "street": "Emily Valley",
+        "city": "Roseland",
+        "state": "Michigan",
+        "zip": "54126"
+    },
+    "contact": {
+        "phone": "(376)715-0277",
+        "servicePhone": "800783470"
+    },
+    "birthday": "1972-22-04",
+    "ip": "100.52.182.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Where do degree enter true. Anything brother before base ago check coach.\nBelieve letter similar wait daughter use across image. Gun activity color kind. Draw ago wear partner.",
+        "bio": "Nation popular something he director particular owner. Language clearly finish.\nTreatment summer likely read area heavy. Place your fight best away improve bad."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
